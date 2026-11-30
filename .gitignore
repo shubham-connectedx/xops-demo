@@ -1,0 +1,17 @@
+# Python / FastAPI
+backend/.venv/
+backend/xops_insights.db
+backend/.env
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node / React / Vite
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+*.local
+
+# OS / Editor
+.DS_Store
+Thumbs.db
