@@ -210,7 +210,7 @@ export const MODULES: PlatformModule[] = [
     live: true,
     liveLabel: "Live API Feed",
     carriedBy: "GitHub webhooks -> FastAPI -> X-Ops API",
-    desc: "Standardized CI/CD pipelines with AI checks on every commit, event-driven insights, and human approval at merge.",
+    desc: "Self-healing agentic deployment pipeline with standardized CI/CD, AI checks on every commit, event-driven insights, and human approval at merge.",
     postures: [
       {
         key: "agents",
@@ -264,7 +264,7 @@ export const MODULES: PlatformModule[] = [
     live: true,
     liveLabel: "Live Dashboard",
     carriedBy: "Billing + usage telemetry",
-    desc: "Cost read per unit of output so every workload change and AI agent run carries its price.",
+    desc: "Token Economics Dashboard reading cost per unit of output so every workload change and AI agent run carries its price.",
     postures: [
       {
         key: "agents",
